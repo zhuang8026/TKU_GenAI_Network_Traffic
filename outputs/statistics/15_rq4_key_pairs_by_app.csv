@@ -1,0 +1,13 @@
+﻿app,pair,pearson,spearman
+ChatGPT,packets_total~bytes_total,0.988,0.938
+ChatGPT,duration_s~bytes_total,0.315,0.635
+ChatGPT,bytes_up~bytes_down,0.842,0.656
+ChatGPT,avg_pkt_size~throughput_kbps,0.067,-0.091
+Copilot,packets_total~bytes_total,0.776,0.956
+Copilot,duration_s~bytes_total,0.306,0.509
+Copilot,bytes_up~bytes_down,0.107,0.634
+Copilot,avg_pkt_size~throughput_kbps,0.07,0.287
+Gemini,packets_total~bytes_total,0.932,0.955
+Gemini,duration_s~bytes_total,0.532,0.566
+Gemini,bytes_up~bytes_down,0.334,0.555
+Gemini,avg_pkt_size~throughput_kbps,-0.072,-0.111

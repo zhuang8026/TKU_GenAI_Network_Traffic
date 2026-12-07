@@ -1,0 +1,6 @@
+﻿,bytes_total,bytes_total,bytes_total,bytes_total,bytes_total,packets_total,packets_total,packets_total,packets_total,packets_total,duration_s,duration_s,duration_s,duration_s,duration_s,avg_pkt_size,avg_pkt_size,avg_pkt_size,avg_pkt_size,avg_pkt_size,throughput_kbps,throughput_kbps,throughput_kbps,throughput_kbps,throughput_kbps
+,n,mean,median,Q1,Q3,n,mean,median,Q1,Q3,n,mean,median,Q1,Q3,n,mean,median,Q1,Q3,n,mean,median,Q1,Q3
+app,,,,,,,,,,,,,,,,,,,,,,,,,
+ChatGPT,1386,1453400.151,5155.0,4590.0,18906.25,1386,1636.817,16.0,16.0,48.0,1386,190.907,0.418,0.325,300.085,1386,407.704,314.448,287.133,402.298,1386,102.153,94.239,37.813,128.596
+Copilot,1915,74261.649,13207.0,8123.0,25583.0,1915,172.068,29.0,23.0,65.0,1915,148.427,37.781,0.443,178.502,1915,410.246,409.622,338.588,474.871,1914,117.266,3.899,1.004,157.446
+Gemini,761,324599.003,10047.0,7908.0,48155.0,761,454.633,32.0,27.0,93.0,761,173.948,20.558,0.279,241.421,761,419.672,315.957,277.967,557.783,755,136.107,26.634,4.202,235.833

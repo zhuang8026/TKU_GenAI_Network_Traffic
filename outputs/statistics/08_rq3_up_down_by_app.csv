@@ -1,0 +1,4 @@
+﻿app,flows,up_MB,down_MB,up_pkts_k,down_pkts_k,median_bytes_up,median_bytes_down,median_up_ratio,flows_down_dominant_pct,down_share_bytes,down_share_pkts,down_up_ratio_bytes
+ChatGPT,1386,71.1364,1943.2762,731.375,1537.254,2836.0,2033.0,0.5546,28.4271,0.9647,0.6776,27.3176
+Copilot,1915,25.1287,117.0823,156.214,173.297,5564.0,8791.0,0.3814,68.3029,0.8233,0.5259,4.6593
+Gemini,761,12.6703,234.3496,98.452,247.524,6442.0,6330.0,0.3102,63.4691,0.9487,0.7154,18.496

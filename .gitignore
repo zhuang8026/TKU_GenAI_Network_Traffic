@@ -1,0 +1,11 @@
+# 虛擬環境與暫存
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.fonts/
+.claude/
+
+# 資料授權為 CC BY-NC-ND 4.0：原始資料與清理後資料不公開上傳
+data/raw/
+data/cleaned.csv

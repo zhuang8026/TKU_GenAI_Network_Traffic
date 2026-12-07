@@ -1,0 +1,5 @@
+﻿step,rows,reason
+0. 一般資料集全部 biflow,12529,233 個 JSON 擷取檔攤平
+1. 保留目標 App 標籤,6585,排除系統／背景流量與標籤不符資料夾的 flow
+2. 保留 exact 標籤,4129,排除以多數決推定標籤（most-common）的 flow
+3. 保留 payload > 0,4062,排除只有握手／ACK、沒有傳輸資料的 flow

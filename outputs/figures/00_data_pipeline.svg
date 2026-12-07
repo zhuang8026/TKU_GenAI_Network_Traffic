@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="'PingFang TC','Noto Sans TC','Microsoft JhengHei',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="600" y="44" text-anchor="middle" font-size="28" font-weight="700" fill="#0f172a">資料模型建構流程</text>
+  <text x="600" y="74" text-anchor="middle" font-size="16" fill="#64748b">MIRAGE-GenAI-2025 → 清理後分析資料表（分析單位：biflow）</text>
+
+  <!-- Row 1: source → raw → flatten -->
+  <g font-size="17">
+    <rect x="40" y="110" width="250" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="165" y="145" text-anchor="middle" font-weight="700" fill="#1e3a8a">① 資料來源</text>
+    <text x="165" y="172" text-anchor="middle" fill="#1e293b">Zenodo 23158569</text>
+    <text x="165" y="197" text-anchor="middle" fill="#475569" font-size="14">242.7 MB zip · MD5 驗證</text>
+
+    <rect x="345" y="110" width="250" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="470" y="145" text-anchor="middle" font-weight="700" fill="#1e3a8a">② 原始 JSON</text>
+    <text x="470" y="172" text-anchor="middle" fill="#1e293b">一般資料集 233 檔</text>
+    <text x="470" y="197" text-anchor="middle" fill="#475569" font-size="14">3 App × Text／Multimodal</text>
+
+    <rect x="650" y="110" width="250" height="110" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="775" y="145" text-anchor="middle" font-weight="700" fill="#1e3a8a">③ 攤平成表格</text>
+    <text x="775" y="172" text-anchor="middle" fill="#1e293b">12,529 筆 biflow</text>
+    <text x="775" y="197" text-anchor="middle" fill="#475569" font-size="14">讀取 flow_metadata 等欄位</text>
+
+    <rect x="955" y="110" width="205" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="1057" y="145" text-anchor="middle" font-weight="700" fill="#92400e">④ 篩選 1</text>
+    <text x="1057" y="172" text-anchor="middle" fill="#1e293b">只留目標 App</text>
+    <text x="1057" y="197" text-anchor="middle" fill="#475569" font-size="14">→ 6,585 筆</text>
+  </g>
+  <g stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#arr)">
+    <line x1="290" y1="165" x2="340" y2="165"/>
+    <line x1="595" y1="165" x2="645" y2="165"/>
+    <line x1="900" y1="165" x2="950" y2="165"/>
+    <path d="M1057,220 L1057,265 L1100,265 L1100,300"/>
+  </g>
+
+  <!-- Row 2 (right to left): filter2 → filter3 → features → output -->
+  <g font-size="17">
+    <rect x="955" y="305" width="205" height="110" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="1057" y="340" text-anchor="middle" font-weight="700" fill="#92400e">⑤ 篩選 2、3</text>
+    <text x="1057" y="367" text-anchor="middle" fill="#1e293b">exact 標籤＋payload&gt;0</text>
+    <text x="1057" y="392" text-anchor="middle" fill="#475569" font-size="14">→ 4,062 筆（= 論文）</text>
+
+    <rect x="650" y="305" width="250" height="110" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="775" y="340" text-anchor="middle" font-weight="700" fill="#065f46">⑥ 欄位整理</text>
+    <text x="775" y="367" text-anchor="middle" fill="#1e293b">重新命名・匿名化</text>
+    <text x="775" y="392" text-anchor="middle" fill="#475569" font-size="14">衍生：上傳比例、傳輸速率</text>
+
+    <rect x="345" y="305" width="250" height="110" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="470" y="340" text-anchor="middle" font-weight="700" fill="#065f46">⑦ 品質檢查</text>
+    <text x="470" y="367" text-anchor="middle" fill="#1e293b">缺失・重複・一致性</text>
+    <text x="470" y="392" text-anchor="middle" fill="#475569" font-size="14">極端值保留，以中位數分析</text>
+
+    <rect x="40" y="305" width="250" height="110" rx="12" fill="#0f172a" stroke="#0f172a" stroke-width="2"/>
+    <text x="165" y="340" text-anchor="middle" font-weight="700" fill="#ffffff">⑧ cleaned.csv</text>
+    <text x="165" y="367" text-anchor="middle" fill="#e2e8f0">4,062 筆 × 19 欄</text>
+    <text x="165" y="392" text-anchor="middle" fill="#94a3b8" font-size="14">數值欄位 12 個</text>
+  </g>
+  <g stroke="#475569" stroke-width="2.5" fill="none" marker-end="url(#arr)">
+    <line x1="955" y1="360" x2="905" y2="360"/>
+    <line x1="650" y1="360" x2="600" y2="360"/>
+    <line x1="345" y1="360" x2="295" y2="360"/>
+  </g>
+
+  <text x="600" y="470" text-anchor="middle" font-size="15" fill="#64748b">排除：系統／背景流量 5,944 筆・推定標籤 2,456 筆・無資料傳輸 67 筆　｜　原始 zip 保留不修改</text>
+  <text x="600" y="500" text-anchor="middle" font-size="13" fill="#94a3b8">資料來源：Montieri, Nascita, Pescapè (2026), Computer Networks 112237 · CC BY-NC-ND 4.0</text>
+</svg>

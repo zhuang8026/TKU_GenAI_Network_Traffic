@@ -1,0 +1,11 @@
+# 儀表板（app.py）
+streamlit>=1.40
+plotly>=5.24
+pandas>=2.2
+numpy>=1.26
+# 統計分析與靜態圖表（analysis.ipynb）
+scipy>=1.13
+matplotlib>=3.9
+seaborn>=0.13
+# 在本機執行筆記本時才需要（Colab 已內建）
+jupyter

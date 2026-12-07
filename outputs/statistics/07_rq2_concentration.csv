@@ -1,0 +1,5 @@
+﻿app,n,top1pct_flows,top1pct_share,top10_flows_share,flows_lt_100KB_pct,flows_ge_1MB
+ChatGPT,1386,14,0.5201,0.4401,0.8297,127
+Copilot,1915,19,0.3699,0.2668,0.8945,26
+Gemini,761,8,0.2531,0.3011,0.7898,57
+ALL,4062,41,0.6412,0.3689,0.8528,210

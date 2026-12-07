@@ -1,0 +1,7 @@
+﻿app,activity,captures,flows_median,MB_median,MB_mean,MB_total
+ChatGPT,Multimodal,40,18.0,12.06,13.28,531.29
+ChatGPT,Text,40,17.0,21.55,37.08,1483.12
+Copilot,Multimodal,38,26.0,2.6,2.93,111.29
+Copilot,Text,38,22.0,0.69,0.81,30.92
+Gemini,Multimodal,38,5.0,5.0,5.12,194.71
+Gemini,Text,39,7.0,1.13,1.34,52.3
